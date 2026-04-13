@@ -1,0 +1,87 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="local" alt="" srcset="" />
+        </div>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hello! I am Rajveer Singh, a passionate and dedicated student currently pursuing Engineering (2nd year). I have a strong interest in learning new technologies and improving my technical skills, especially in web development..</p>
+        </div>
+        <section id="study">
+            <div id="container">
+                <h2>Qualification</h2>
+
+                <h3>Highschool : </h3>
+                <p>R.S Chuadhary highschool Netawari</p>
+                <h3>Intermidiate : </h3>
+                <P>
+                    Diamond Inter College Rampur Bhagan Ayodhya
+                </P>
+                </h3>
+            </div>
+            </div>
+
+
+
+        </section>
+        <section id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="projects">
+                    <div class="card">
+                        <h3>Project 1</h3>
+                        <p>India Tour Website</p>
+                    </div>
+                    <div class="card">
+                        <h3>Project 2</h3>
+                        <p>Mood Based Learnning</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <input type="text" id="name" placeholder="Rajveer Singh"><br><br>
+                <input type="email" id="email" placeholder="rajveer11si@gmail.com"><br><br>
+                <button onclick="submitForm()">Send</button>
+                <p id="msg"></p>
+            </div>
+        </section>
+        <footer>
+            <p>© 2026 My Portfolio</p>
+        </footer>
+        <script>
+            function submitForm() {
+                let name = document.getElementById("name").value;
+                let msg = document.getElementById("msg");
+                if (name === "") {
+                    msg.innerText = "Please enter your name";
+                } else {
+                    msg.innerText = "Thank you, " + name + "!";
+                }
+            }
+        </script>
+</body>
+
+</html>
